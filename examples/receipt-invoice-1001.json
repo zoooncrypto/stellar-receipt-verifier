@@ -1,0 +1,25 @@
+{
+  "network": "testnet",
+  "tx_hash": "1d80f51b3491c2d23dd6e0800484706c9f2db545ebba0f176531a77f7aed9128",
+  "successful": true,
+  "ledger": 6468430,
+  "created_at": "2026-12-27T10:03:30Z",
+  "source_account": "GBHWTK6CH37JJ5RHAJ75QE4HWRZK3GYWG7KXAE32TBYT5HHQW4H7ETBX",
+  "fee_charged_stroops": "100",
+  "memo_type": "text",
+  "memo": "invoice-1001",
+  "operation_count": 1,
+  "payments": [
+    {
+      "type": "payment",
+      "from": "GBHWTK6CH37JJ5RHAJ75QE4HWRZK3GYWG7KXAE32TBYT5HHQW4H7ETBX",
+      "to": "GBMWBKF4IXBV2BVK3AAMWBLI3YDGNQWFF7OE4ILKHVGXKB55H7SQTSMA",
+      "amount": "12.5000000",
+      "asset": "XLM"
+    }
+  ],
+  "explorer_url": "https://stellar.expert/explorer/testnet/tx/1d80f51b3491c2d23dd6e0800484706c9f2db545ebba0f176531a77f7aed9128",
+  "horizon_url": "https://horizon-testnet.stellar.org/transactions/1d80f51b3491c2d23dd6e0800484706c9f2db545ebba0f176531a77f7aed9128",
+  "verified": true,
+  "failures": []
+}

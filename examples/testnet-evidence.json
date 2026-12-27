@@ -1,0 +1,26 @@
+{
+  "network": "testnet",
+  "payments": [
+    {
+      "amount": "12.5000000",
+      "memo": "invoice-1001",
+      "tx_hash": "1d80f51b3491c2d23dd6e0800484706c9f2db545ebba0f176531a77f7aed9128",
+      "to": "GBMWBKF4IXBV2BVK3AAMWBLI3YDGNQWFF7OE4ILKHVGXKB55H7SQTSMA",
+      "from": "GBHWTK6CH37JJ5RHAJ75QE4HWRZK3GYWG7KXAE32TBYT5HHQW4H7ETBX"
+    },
+    {
+      "amount": "3.2500000",
+      "memo": "invoice-1002",
+      "tx_hash": "48f81883c7f325cfa296745d5a5708722fa2e61afaf4cc80cd8c6352c5c54ac2",
+      "to": "GBMWBKF4IXBV2BVK3AAMWBLI3YDGNQWFF7OE4ILKHVGXKB55H7SQTSMA",
+      "from": "GBHWTK6CH37JJ5RHAJ75QE4HWRZK3GYWG7KXAE32TBYT5HHQW4H7ETBX"
+    },
+    {
+      "amount": "0.1000000",
+      "memo": "receipt-demo",
+      "tx_hash": "e74b01e157bf19775a15ede6ee5eb1f86f9123a026fd6f10114e8214c4f1e9ff",
+      "to": "GBMWBKF4IXBV2BVK3AAMWBLI3YDGNQWFF7OE4ILKHVGXKB55H7SQTSMA",
+      "from": "GBHWTK6CH37JJ5RHAJ75QE4HWRZK3GYWG7KXAE32TBYT5HHQW4H7ETBX"
+    }
+  ]
+}
