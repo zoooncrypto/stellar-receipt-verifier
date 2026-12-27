@@ -1,0 +1,4 @@
+.testnet-key
+.venv/
+.tmp/
+__pycache__/
